@@ -12,7 +12,7 @@
 
 7. Restart phone
 
-8. Update Google app to latest version via play store, 
+8. Update `Google` app to the latest version via play store, 
 
 9. Restart phone again
 
