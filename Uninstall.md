@@ -1,0 +1,1 @@
+Flash the module zip again in Magisk Manager or TWRP to completely uninstall it.
