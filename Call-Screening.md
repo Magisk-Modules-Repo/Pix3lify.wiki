@@ -1,4 +1,4 @@
-1. You need Android 9.0 ROM (Like Pixel Experience or close to stock)
+1. You need Android 9.0 ROM on December update (Like Pixel Experience or close to stock)
 
 1. Set language to English (U.S).
 
