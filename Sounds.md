@@ -1,0 +1,2 @@
+# Why doesn't Sounds work?
+Make sure it has access to your external storage, and if that does not work, download [this APK](https://www.apkmirror.com/apk/google-inc/sounds/sounds-2-0-223598125-release/sounds-2-0-223598125-android-apk-download/) and install it.
